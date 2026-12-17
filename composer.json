@@ -1,0 +1,30 @@
+{
+    "name": "gia/gsdd",
+    "description": "Spec files generator from templates.",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Gia\\Gsdd\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Giada",
+            "email": "giada.buzzi@edu.unife.it"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {
+        "illuminate/support": "13.x-dev"
+    },
+    "require-dev": {
+        "pestphp/pest": "4.x-dev",
+        "orchestra/testbench": "11.x-dev"
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    }
+}
